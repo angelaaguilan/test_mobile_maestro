@@ -1,0 +1,26 @@
+appId: com.calculadoraimc
+---
+- launchApp
+#- assertVisible: "Calculadora de IMC"
+#Ubicarme en la caja de texto
+#resource-id" : "weight_input"
+#"resource-id" : "height_input"
+# tap ára hacer click
+
+- tapOn:
+    id: "weight_input"
+# O buscar por texto:
+# text: "Entrada de Peso en kilogramos"
+
+- inputText: "85"
+
+- tapOn:
+    id: "height_input"
+
+- inputText: "183"
+
+- tapOn:
+    id: "calculate_button"
+
+- assertVisible:
+    text: "Sobrepeso"
