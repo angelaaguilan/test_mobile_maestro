@@ -1,0 +1,27 @@
+appId: com.gestortareasapp
+---
+- clearState
+- launchApp
+
+- tapOn:
+    text: "Buscar por título..."
+
+- inputText: "React Native"
+
+- assertNotVisible:
+    text: "Editar"
+    index: 1
+
+- tapOn:
+    text: "Editar"
+    index: 0
+
+- tapOn:
+    text: "Ej: Comprar víveres"
+- inputText: "Realizar los quizzes de la formación"
+
+- tapOn:
+    text: "Guardar"
+
+- assertVisible:
+    text: "Realizar los quizzes de la formación"
