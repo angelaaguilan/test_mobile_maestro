@@ -1,0 +1,22 @@
+appId: com.ecommerce
+---
+#limpiar la sesion por si quedó abierta
+- clearState
+#inicia la APP
+- launchApp
+
+- tapOn:
+    id: "username_input"
+
+- inputText: "testuser"
+
+- tapOn:
+    id: "password_input"
+
+- inputText: "123456"
+
+- tapOn:
+    id: "login_button"
+
+- assertVisible:
+    text: "Catálogo"
